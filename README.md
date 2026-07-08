@@ -28,7 +28,6 @@ The app collects ratings and feedback, calculates food quality scores, and helps
 - Firebase Realtime Database
 - XML
 - Material Design
-- 
 
 ---
 
