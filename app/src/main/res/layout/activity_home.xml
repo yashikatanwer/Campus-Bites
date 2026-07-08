@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Good Afternoon 👋"
+            android:textSize="20sp"
+            android:textColor="#555555"/>
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👤 Foodie"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginTop="6dp"/>
+
+        <TextView
+            android:id="@+id/txtViewProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Profile >"
+            android:textColor="#1976D2"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingTop="4dp"
+            android:paddingBottom="18dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="🔍 Search Food"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🍴 Campus Menu"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#333333"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnMomos"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🥟 Veg Momos"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnPaneerRoll"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🌯 Paneer Roll"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnBurger"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🍔 Veg Burger"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnPizza"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🍕 Veg Pizza"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnPavBhaji"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🥘 Pav Bhaji"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnCholeBhature"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🥙 Chole Bhature"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnRajmaChawal"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🍛 Rajma Chawal"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnCholeChawal"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🍛 Chole Chawal"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnThali"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🍱 Veg Thali"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnSamosa"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🥟 Samosa"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnTea"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="☕ Tea"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnCoffee"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🥤 Cold Coffee"
+            android:textAllCaps="false"
+            android:textSize="16sp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Highest Rated ⭐"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#333333"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:id="@+id/txtHighestFood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/txtHighestQuality"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loading..."
+            android:textSize="16sp"
+            android:textColor="#2E7D32"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Needs Improvement ⚠"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#333333"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Updates automatically based on student reviews"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="30dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

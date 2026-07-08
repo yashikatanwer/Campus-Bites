@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtFoodName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Food"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtAverageRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="⭐ Average Rating : 0.0"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/txtQuality"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="📊 Food Quality Score : 0%"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/txtFresh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="✅ Fresh : 0%"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/txtHygienic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✅ Hygienic : 0%"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/txtWorthPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✅ Worth Price : 0%"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/txtTooOily"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="⚠ Too Oily : 0%"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/txtTooSpicy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠ Too Spicy : 0%"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/txtColdFood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠ Cold Food : 0%"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/txtHygieneIssue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠ Hygiene Issue : 0%"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="📝 Student Reviews"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtReviews"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="No reviews yet."
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+</ScrollView>
